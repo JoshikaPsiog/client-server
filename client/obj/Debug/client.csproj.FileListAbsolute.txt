@@ -1,0 +1,8 @@
+C:\Users\joshika.mahendrababu\source\repos\client\client\bin\Debug\client.exe.config
+C:\Users\joshika.mahendrababu\source\repos\client\client\bin\Debug\client.exe
+C:\Users\joshika.mahendrababu\source\repos\client\client\bin\Debug\client.pdb
+C:\Users\joshika.mahendrababu\source\repos\client\client\obj\Debug\client.csproj.AssemblyReference.cache
+C:\Users\joshika.mahendrababu\source\repos\client\client\obj\Debug\client.csproj.CoreCompileInputs.cache
+C:\Users\joshika.mahendrababu\source\repos\client\client\obj\Debug\client.exe
+C:\Users\joshika.mahendrababu\source\repos\client\client\obj\Debug\client.pdb
+C:\Users\joshika.mahendrababu\source\repos\client\client\obj\Debug\client.exe.config
